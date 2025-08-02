@@ -1,0 +1,69 @@
+/* transition property ko all set karne k matlab jitni bhi transition krty hue changes aye or tansition duration ka matlab un changes ko 2 second lgy */
+/* taransition timing function se transition ka tareeka define karty jese steps mein yaha ye 4 steps mein transiyion ho rahe ager ease in likhengy tou tou ahista se change ho ga is k ilawa or bhi hai */
+/* transition delay se hum set kr sakty k hamra change kitne der bad ho */
+/* is tarha hum ese one line mein likh sakty  */
+/* transfrom rotate se hum ise rotate kr sakty apne hisaab se */
+ /* .row wala x axis hotaor coloum wala y axis hota bahir ki taraf wala z axis hota . transform scale hai ager aik value likhty tou wo y and x axis dono pr apply hoti lakin ager hum chahy tou tou alag alag value bhi daal sakty ismein phely value x axis k liye hoti or y axis k liye dosre value phir is hisaab se is ka size barra hota hai x axis mein kia tou height or y mein kia tou row*/ 
+#one{ 
+    height:100px;
+    width: 100px;
+    border:2px solid black;
+    background-color: rgb(77, 201, 201);
+    position: absolute;
+    top:400px;
+    left: 400px;
+    /* transition-property: all;
+    transition-duration: 2s;
+    transition-timing-function: ease-in;
+    transition-delay: 1s; */
+    transition: all 2s ease-in 1s;
+    transform: rotate(180deg);
+    transform: scaleY(2);
+    transform: scale(2,3);
+
+}
+/* is se jitne bhi div hongy un per hover krne se matlab un per mouse le kr jane se un mein jo changes karne ho likh sakty jese yaha humne is ka color or font size change kia */
+/* transform translate se hum jitna chahy utna ise move krwa sakty y likhengy tou upper jaye ga minus mein value dengy tou neche ise hi x likhengy tou right pr or ager minus mein value likhhengy tou left or ager translate k agy x ya y na likh k aik sath coma daal k bracket mein likh sakty value phely x ki phir y */
+/* skew se jitne deg di ho utne degree dono kinaro se pakar k khench dega */
+#one:hover{
+    background-color: palevioletred;
+    font-size: 20px;
+    transform: scale(3);
+    transform: translateX(-800px);
+    transform: skew(44deg); 
+}
+/* is active likhne se jitne bhi div honge jab hum unhe click karengy jab tak click kr k rakhengy us me jo changes karna chahy kr sakty jese yaha hum ne background color or text color change kia */
+#one:active{
+    background-color: rgb(45, 45, 158);
+     color: white;
+}
+/* border radius 0 karne se box circle mein tabdeel ho jaye ga */
+/* baki sab transition jesa hi hai animation mein ye animation iteration count ka matlab hai animation kitne bar ho */
+#two{
+    height: 200px;
+    width: 200px;
+    border: 2px solid black;
+    position: absolute;
+    left: 300px;
+    border-radius: 50%;
+    background-color: rgb(52, 32, 70);
+    color: rgb(26, 39, 49);
+    /* animation-name: coloranimate ;
+    animation-duration: 2s;
+     animation-timing-function:ease in; 
+    animation-delay:0s ;
+    animation-iteration-count:infinite ;
+    animation-direction: reverse; */
+    animation: colorAnimate 2s ease-in 2s infinite normal ;
+}
+/* ye key frame aik tarha ka blue print hai jese hum animatation property use karne se phely banaty hai */
+/* 0% from k liye or 100% to k liye use transition shuru 0 se hogi or khtam 100 per ager bech mein kuch karwana ho tou 50% mein likh sakty */
+@keyframes colorAnimate {
+    0%{left:0px;
+    background-color: rgb(146, 192, 18);}
+    50%{
+        background-color: blanchedalmond;
+    }
+    100%{left: 200px;
+    background-color: rgb(167, 11, 11);}
+}

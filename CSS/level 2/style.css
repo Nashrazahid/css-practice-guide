@@ -1,0 +1,76 @@
+/* jab hum inspect karty hai jo hissa blue hota hai wo content wala part hota or orange margin hota */
+
+/* border width se hum border ki chorraye set kr sakty .ager koi content border mein hoga tou text align se wo border k ander hi center right ya left hoga*/
+.new{
+    height:100px;
+    width:100px;
+    background-color: pink;
+    border-width: 2px;
+    border-style: solid;
+    border-color: brown;
+    text-align: right;
+    padding: 50px;
+}
+/* jo kam hum opper teen line mein kr rahe thy wo shortcut mein aik line mein ye border wali line se likh sakty.padding se ap content or border k bech gap set kr sakty */
+h1{
+    height: 50px;
+    width: 120px;
+    background-color: blueviolet;
+    border:3px dotted black;
+    border-radius: 10px;
+    padding-left: 25px;
+    padding-right: 25px;
+    padding-top:25px;
+    padding-bottom: 25px;
+
+    
+}
+/* 50% se box circle mein convert ho jaye ga. us k ilawa px mein bhi apne hisaab se goolaye set kr sakty. padding hum aik sath jab likhengy ager same ho tou aik hi laki ager alag ho tou sab ko alg alg set kr sakty clock wise likhengy phely top phir right phir bottom phir left  */
+h2{
+    height:100px;
+    width: 100px;
+    border:3px dotted black;
+    border-radius: 50%;
+    padding: 50px 25px 25px 25px
+}
+/* element k ander space chahiye ho tou padding use karengy ager bahir space chaiye ho tou margin  */
+h3 {
+    height:100px;
+    width: 100px;
+    border:3px double black;
+    margin :50px
+}
+/* block element html mein wo hoty hai jo 100% width le lete hai misaal k tor pe div or h1.inline wo element hoty hai jitni zaroorat hoti sirf utne width lete jese jese span,a,button,input.hum block element ko inline mein or inline ko block element mein change kr sakty hai */
+h5{
+    display: inline;
+}
+/* visibility hidden bhi display none ki tarha hai lakin is mein fark ye hai k display none mein wo chez gaib ho jati or us ki koi jagga baki nhi rehti lakin visibility hidden mein chex gaib ho jati lakin uski jagga khali baki reh jati */
+.one{
+    color:beige;
+    background-color: rgb(184, 99, 99);
+    height: 100px;
+    width:100px;
+    margin: 25px;
+    padding: 25px;
+    visibility:hidden
+}
+/* isse koi chex jo apne likhi hoye ho html mein use gaib karne k liye hai */
+.two{
+    color:beige;
+    background-color: rgb(35, 15, 54);
+    height: 100px;
+    width:100px;
+    margin: 25px;
+    padding: 25px;
+    display: none;
+}
+/* inline-block inline ki tarha hi hota hai lakin ismein hum margin or padding set kr sakty .rgba se hum ye set kr sakty k color kitna light ya dark dekhe ga ise hum 0 se le kr 1 tak set kar sakty jese 0 ,0.55,0.66 etc*/
+.three{
+    color:beige;
+    background-color: rgba(17, 17, 49,0.88);
+    height: 100px;
+    width:100px;
+    margin: 25px;
+    padding: 25px;
+    display: inline-block;
+}

@@ -1,0 +1,28 @@
+/* div{ 
+    height: 100px;
+    width:100px;
+    background-color: green;
+    border-radius:50px ;
+ } */
+  /* padding or margin zero likhne se ager koi padding ya margin by default set ho ese manage nhi karna parta is liye project shuru karne se phely ise set kr lete */
+  *{
+    padding: 0;
+    margin:0;
+    color:white
+  }
+ #navbar{
+    height :60px;
+    background-color: black;
+}
+button{
+    background-color: #f08804;
+}
+#logo{
+    color:#f08804;
+    font-size: 25px;
+    
+}
+a{
+    margin-right: 200px;
+    text-decoration: none;
+}

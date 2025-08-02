@@ -1,0 +1,48 @@
+/* color property ka kam hota forground. forground ka matlab hota hai wo chez jo samne hoti jese text button or link wagera */
+/* is tarha aik element select kr sakty is se jitne bhi h3 hongy unhe select kr sakty us hisaab se property set ho sakty hai */
+h3{
+    color :brown;
+}
+button{
+    color:blue;
+    background-color: rgb(32, 7, 54);
+}
+/* background property se web page ka background color set hota  */
+body{
+    background-color: rgb(191,34,115);
+}
+/* rgb color ko mix kr k naya color banaty r g b mein r k matlab red g ka green b k matlab blue. 0 se 255 ki range me set kr sakty hai. google se color picker search kr k bhi rgb dekh sakty. is se text cases set hoty is mrin capatilized likhne se har word ka phely word capital ho jaye ga .none bhi kr sakty*/
+h2{
+    color: rgb(255,129,200);
+    text-transform: uppercase;
+}
+/* ye hexadecimal color mixer ka dusra tareeka hai hexa ka matlab 6 alphabet a se f tak or dec ka matlab 10 tak k no do do no hr color k red blue or green. iski value se phehly # lagaty */
+h3{
+    color: #112f18
+}
+/* star ko astrick khety ye universal selector hai is se jo jo bhi likha hota sab ko select kr k color ya baki jo bhi property set karne ho kr sakty*/
+* {
+    color :rgb(32, 7, 54)
+}
+/* is tarha phely html mein id set kr k hum # k sath id name likh kr bhi select kr sakty.id name hr element ka alg hona chahiye ye font size se font ka size set kr sakty 900 tak */
+#heading_one{
+    color:black;
+    font-size: 100px;
+    
+}
+/*ise bhi html per set krni phely multiple element per same kam karna hota tou hum aik hi name k class multiple element ko de sakty hai*/
+.myclass{
+    color:blueviolet
+}
+/* isse se hum alignment ajdust karty matlab kis side se likhaye shuru ho. font family se hum font ka style change kr sakty. aik bhi likh sakty ye coma daal k teen likhne ka maqsad hai k ager phela us broswer pr na chaly tou dosri ager wo nhi tou teesri fall back machanism . line k darmian gap ko line hieght se set kar sakty hai */
+p{
+  text-align:right;
+  font-family: 'Courier New', Courier, monospace;
+  line-height: 66px;
+}
+/* ye decoration wali line text per line k liye hai over line opper line k liye under line neche line k liye or bech mein line k liye line through or none likh k hum line hata bhi sakty lagi hue sath color bhi likh sakty taky us color ki line ho or humy kis tarha ki line chahiye wo bhi likh sakty font weight se hum font ka garrha ya halka kr sakty 100 se kr 900 kr sakty ya phir lighter bold wagera likh sakty */
+h1{
+    text-align:center;
+    text-decoration: blue dotted line-through;
+    font-weight: 400;
+}

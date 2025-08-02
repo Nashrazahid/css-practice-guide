@@ -1,0 +1,80 @@
+/* persontage parent element comparission mein hota hai matlab parent tag k kitne % per set karna ho . parent tag matlab jab kisi tag mein koi dosra tag banate tou jis tag mein banaya hota wo parent tag hota hai */
+/* vh view port hight hoti hai is k matlab browser k hisaab se utne height set hona  */
+/* vw view widht hoti hai is ka matlab broswer k hisaab se utne width set hona */
+#box1{
+    height: 100vh;
+    width: 30vw;
+    background-color: rgb(75, 45, 16);
+    font-size: 10px;
+}
+/* font-size 3em ka matlab parent element se 3 gunna barra. ise tarha hai ager hum 0.5em likh de tou hum is ka size parent element se adha kr sakty   */
+/* or ager width 5em ho is ka matlab hota apne hi font size ka 5 gunna ya parent element k font size se barra */
+/* rem ka matlab hota html k root element k font size k hisaab*/
+#box2{
+    height: 50px;
+    width: 30%;
+    background-color: rgb(129, 68, 7);
+    margin :10%;
+    font-size: 2em;
+    width: 5rem;
+}
+div{
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+    border: 2px solid black;
+    display: inline-block
+}
+/* position static ka matlab by default jo position ho ise change nhi kia ja sakta matlab static set krne k bad koi tabdeeli lago nhi ho gi */
+#one{
+    position:static;
+}
+/* relative ka matlab ap ise shift kr sakty matlab top se 20px shift karengy tou ye bottom ki taraf shift ho jaye ga relative per hum left,right,top,bottom,z-index sab is pr apply kr sakty hai */
+/* z index se dekhengy k kon sa element kis element ko cover karega matlab overlap karega .0 ye b default set hota ho phely likha ho wo . minus mein likhengy  z-index k value tou peche chala jaye ga or ager positive value likhengy tou jo peche hoga wo agy aa jaye ga */
+#two{
+    position:relative;
+    top: 20px;
+    right:20px;
+    z-index: -2;
+}
+/* document flow se hat kr parent tag k hisaab se set hoga ya nearly position*/
+#three{
+    position:absolute;
+    right: 20px;
+    
+}
+/* ye position hum usally header or footer ko ki position fix krne k liye use krty. ye browser per jaha fix karty wahi rehty  */
+#four{
+    position:fixed;
+    top:0;
+}
+/* browser scroll karne per bhi us ki jo position ho gi wahi stick rahega */
+#five{
+    position:sticky;
+    top:0;}
+    
+/* }phely mene is akhir waly div k parent div ko eleven id double line ki waja se hata dia   */
+/* unsplash web ese web hai jis se hum free lisence photos download kr sakty */
+#eleven {
+    height: 100px;
+    width: 100px;
+    background-color: rgb(25, 88, 88);
+    border: 2px solid black;
+    display: inline
+}
+/* cover me jitna image ka hissa is box mein aa saky ga aa jaye ga bina empty space k hum ziada tar yehi use karengy*/
+#six{
+    background-image: url("bird-photo.jpng");
+    background-size: cover;
+}
+/* contain se puri pic ati hai space baki reh jata hai ager no repeat laga ho */
+#seven{
+    background-image: url("bird-photo.jpng");
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+/* auto se wo jo by default hoti hai */
+#eight{
+     background-image: url("bird-photo.jpng") ;
+     background-size: auto;
+}

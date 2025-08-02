@@ -1,0 +1,69 @@
+body{
+    text-align: center;
+}
+div{
+    height: 50px;
+    width:50px;
+    display: inline-block;
+    border: 2px solid black;
+    
+}
+/* flex property hum container k liye use karty hai individula icon k liye nhi. container mein jo box hongy wo use mein fix rahengy chahy unhe apne height or width kam hi q na karni parry.jab tak in ka content matlab font size allow karta hai  row rirection by default hoti hai. main-axis row ka matlab left se right or reverse main axis row ka matlab hota right se left . coloum se top se le kr bottom tak set ho jaye ga . column reverse se bottom se top ki taraf aye ga */
+/* justify-content ko ager hum flex-start set kary tou sequence wohi rahe ga lakin pora lay out uth k flex-end side chala jaye ga ager left kare tou left or ager center kary tou center .or ager coloum ho tou flex start se layout opper ki tarf or flex end se neche.space around se bech box k bech space aa jaye gi by default bech mein ziada or sare box k end mein kam . evenly se even or between se sirf bech mein side k box container k sath hi lagy rahengy  */
+/* jab hamara content multiple lines mein hota hai align content tab kam krta warna esa khas fark nhi ata is liye wrap ki madad se is multiple lines mei le aye  */
+/* align content ko center karne se sara content darmian mein aa jata hai baki jagga khali reh jati ise tarha flex end se end pr or flex start se start pr . align content center se bech ka space khatam ho gaya*/
+#container{
+    width: 800px;
+    height: 500px;
+    display:flex;
+    flex-direction: row;
+    justify-content: center;
+    /* flex-wrap: wrap; */
+    align-items: center;
+    /* align-content: flex-start;   */
+    
+
+}
+/* align self se aik specific content ko adjust kr sakty . jo container mein likha ho ga us se ziada priority hogi iski. align content dia ho phir nhi chalti ye property */
+/* shrink se aik specific chez ka size kam ho jata jese 2 se do gunna . or baki sare element container k hisab se adjust hoty  .lakin box 1 do gunna shrink hoga 1  by default or 0.5 se baki ki nisbat kam chota kr sakty .ise 0 set karne se chahy container ka size kuch bhi ho box ka size tabdeel nhi hoga*/
+#box1{
+    background-color: rgb(38, 141, 141);
+    /* height: 79px; */
+    /* align-self: flex-start; */
+     /* flex-shrink: 2;  */
+}
+#box2{
+    background-color: rgb(194, 100, 147);
+    flex-grow: 10;
+}
+#box3{
+    background-color: rgb(150, 44, 102);
+    /* width: 66px; */
+}
+#box4{
+    background-color: rgb(81, 189, 108);
+}
+#box5{
+    background-color: rgb(192, 120, 73);
+}
+#one{
+    height: 50px;
+    width: 50px;
+    background-color:orange;
+}
+/* media k sath round bracket mein hum jo width likhty jab itne screen per web aye tou kia changes karne wo likhne curly bracket mein */
+@media (width:600px) {
+    #one{background-color: red;}
+}
+/* or min width ka matlab k jitni value di hai utne ya is se ziada screen ho tou ye changes ho */
+@media (min-width:300px) {
+    #one{background-color:green;}
+}
+/* max ka matlab jitne value di ho utne ya is se kam */
+@media (max-width:200px) {
+    #one{background-color:rgb(60, 0, 128);}
+}
+/* range k liye is tarha set kr sakty jese yaha likha hai 800 se le kr 900 tak ho tou is tarha set kr sakty */
+@media (max-width:800px)and(min-width:900px) {
+    #one{background-color:rgb(5, 1, 10);}
+}

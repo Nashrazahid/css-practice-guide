@@ -1,0 +1,14 @@
+.loader{
+    height:100px;
+    width: 100px;
+    border-radius: 50%; 
+    border:10px solid rgb(87, 187, 212);
+    border-top: 10px solid rgb(68, 94, 119);
+    animation: spinAnimate 1s ease-in-out 0s infinite normal;
+}
+@keyframes spinAnimate {
+   from
+   {transform:rotate(0deg) }
+   to
+   {transform: rotate(360deg);} 
+}
